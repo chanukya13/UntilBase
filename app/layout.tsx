@@ -21,3 +21,7 @@ export const metadata: Metadata = {
     google: "6FJUFvJUiLwYQkdyaiNgM_Vybtgj4yOOvJ3wVpp1-iI",
   },
 };
+
+export default function RootLayout({children}:{children:React.ReactNode}) {
+  return <html lang="en" data-design="iris" className="dark" suppressHydrationWarning><body><AppShell>{children}</AppShell></body></html>;
+}
