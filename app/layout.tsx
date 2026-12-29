@@ -10,7 +10,14 @@ import "./appearance.css";
 import "./workbench.css";
 import "./experiment.css";
 import { AppShell } from "@/components/app-shell";
-export const metadata: Metadata = { title:{default:BRAND_NAME+" — "+TAGLINE.join(" "),template:"%s · "+BRAND_NAME}, description:"Learn algorithmic reasoning with visual traces, four programming languages, prediction, counterexamples, experiments and independent mastery." };
-export default function RootLayout({children}:{children:React.ReactNode}) {
-  return <html lang="en" data-design="iris" className="dark" suppressHydrationWarning><body><AppShell>{children}</AppShell></body></html>;
-}
+export const metadata: Metadata = {
+  title: {
+    default: BRAND_NAME + " — " + TAGLINE.join(" "),
+    template: "%s · " + BRAND_NAME,
+  },
+  description:
+    "Learn algorithmic reasoning with visual traces, four programming languages, prediction, counterexamples, experiments and independent mastery.",
+  verification: {
+    google: "6FJUFvJUiLwYQkdyaiNgM_Vybtgj4yOOvJ3wVpp1-iI",
+  },
+};
